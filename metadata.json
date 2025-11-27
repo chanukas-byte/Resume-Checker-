@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ResumeAI Matcher",
+  "description": "An ATS-style resume analyzer that compares your resume against job descriptions using Google Gemini, providing scores, gap analysis, and optimization tips.",
+  "requestFramePermissions": []
+}
